@@ -129,7 +129,7 @@ public/
 
 **Radhe Patel**
 
-📧 Email: PATELRADHE112233@GMAIL.COM
+📧 Email: patelradhe112233@gmail.com
 
 📱 Mobile: +91 9313469131
 
