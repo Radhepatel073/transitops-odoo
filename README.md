@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TransitOps — Smart Transport Operations Platform
 
 A fully working fleet / trip / driver / maintenance / expense management system,
@@ -77,3 +78,7 @@ proxy.ts                  route-level RBAC enforcement (Next 16's middleware)
   switch to hosted Postgres first.
 - Set a real `AUTH_SECRET` in production — generate one with `openssl rand -base64 32`
   (see `.env.example`).
+=======
+# transitops-odoo
+odoo hackthon
+>>>>>>> 836bc593b3ed6cecebc211536d8a94e6635196e8
